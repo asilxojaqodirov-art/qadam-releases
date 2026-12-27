@@ -10,7 +10,7 @@ This repository holds release notes, guides and the Android downloads. The app's
 
 ## Download
 
-- **Android:** download the APK from the [latest release](../../releases/latest) or from https://qadam-ivory.vercel.app/download/
+- **Android:** download [qadam-build-32.apk](downloads/qadam-build-32.apk) (SHA-256 in the file next to it), or the newest build from https://qadam-ivory.vercel.app/download/
 - **Web:** open https://qadam-ivory.vercel.app in any browser.
 
 The APK is a debug build signed for testing. It is not on Google Play.
